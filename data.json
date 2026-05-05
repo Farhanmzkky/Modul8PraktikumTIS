@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1777961686037,
+    "date": "05/05/2026, 13.14.46",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran transportasi masih wajar dan terkendali."
+  },
+  {
+    "id": 1777961735847,
+    "date": "05/05/2026, 13.15.35",
+    "description": "beli bensin 30000",
+    "category": "transport",
+    "amount": 30000,
+    "advice": "Pengeluaran transport masih dalam batas wajar dan terkendali."
+  }
+]
